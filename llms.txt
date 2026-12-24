@@ -1,0 +1,21 @@
+# Fock Coherence Readout
+
+Start in README.md. One equiprobable sign is encoded between vacuum and photon number N. The output is a decision on memory alone. The environment is never observed.
+
+## Read by question
+
+- What is the control resource and what is optimized? science/model.md gives the theorem, cutoff 2N, fixed finite scaled loss, leading time and strict distinction between the two actuator classes.
+- How can the limit hold for nonclassical packets and arbitrarily large memory? science/front.md uses exponential weights, polar factors and positivity. Read sections 2 and 4 for the early-time and arbitrary-time bounds.
+- Why is one prescribed displacement weaker? science/reference.md constructs a number-conserving dilation at fixed N, sums the shifted Poisson overlap and gives a finite bound.
+- What actually attains both values? science/pulses.md gives coherent tagging, real rotations, phase masks, loss during preparation, the two coherent paths and a cutoff residual estimate.
+- What is inherited? references/related-work.md and references/references.bib locate oscillator readout, conditional forces, dephasing and the static reference argument.
+
+## Study and reproduce
+
+- learning/BRIDGE.md translates Blais et al., Circuit Quantum Electrodynamics, arXiv:2005.12667v1. The relative jump sign under conditional parity is the key worked example.
+- learning/MILESTONES.md has 12 background and 18 narrative milestones. M13–M18 cover the general ceiling, M19–M25 the protocols, M26–M28 the shared bound and M29–M30 finite interpretation.
+- verification/README.md specifies packages and expected output. From the root run OPENBLAS_NUM_THREADS=1 python3 -B verification/check.py. Compare full preparation and motion-only calculations separately.
+
+## Scope
+
+The exponents describe bias, twice success probability minus one. At scaled time tending to 1/2 the best limiting biases are exp(−x/12) for block control and exp(−x/4) for the shared drive. Only the first value is proved optimal over all times. The factor of three in required duration for a shared drive is a necessary condition when x is positive. It is not an attained duration claim. The model grants arbitrarily fast number-diagonal gates and charges all time for changing number. No guarantee is made at an exact finite deadline or for a fixed nonzero loss-to-drive ratio as N grows.
