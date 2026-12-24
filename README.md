@@ -2,7 +2,7 @@
 
 A cavity contains $`(|0\rangle\pm|N\rangle)/\sqrt2`$. Both signs have the same photon counts. Can a separate qubit learn the sign before escaping photons destroy the coherence?
 
-**Reversing the force on just one branch divides the loss exponent by three at the fastest leading readout time.** The advantage comes from what the emitted light reveals while the oscillator moves. A final phase correction can make the oscillator states coincide, but it cannot recall the light.
+**Reversing the force on just one branch divides the loss exponent by three at the shortest asymptotic readout time.** The advantage comes from what the emitted light reveals while the oscillator moves. A final phase correction can make the oscillator states coincide, but it cannot recall the light.
 
 ## The limit
 
@@ -18,7 +18,7 @@ T=\left(\frac12+o(1)\right)\frac{\sqrt N}{g}.
 | Independent nearest-neighbor blocks | $`e^{-x/12}`$ | 75% |
 | One prescribed displacement drive | $`e^{-x/4}`$ | 56.25% |
 
-Any fixed fractional reduction in this time gives vanishing bias. With independent blocks, even waiting longer cannot improve the limiting bias. For a shared drive the optimum at longer times remains open.
+Any fixed fractional reduction in this time gives vanishing bias. With independent blocks, even waiting longer cannot improve the limiting bias. For positive $`x`$, a shared drive would need **at least three times the leading duration** to match the controlled bias. Whether that longer duration suffices remains open.
 
 The theorem uses levels zero through $`2N`$, unobserved vacuum loss, noiseless memory and arbitrarily fast number-diagonal gates. Only memory is measured. The time includes subleading preparation costs. The table gives attainable asymptotic limits at finite $`x`$, with no claim of equal performance at a fixed finite deadline.
 
@@ -36,6 +36,10 @@ The theorem uses levels zero through $`2N`$, unobserved vacuum loss, noiseless m
 | Can a nonclassical controller move the sign faster? | [Propagation and loss](science/front.md) |
 | Why is a classical drive subject to a phase-reference bound? | [Shared drive](science/reference.md) |
 | How do preparation, switching and truncation affect the result? | [Explicit pulses](science/pulses.md) |
+
+## Study the result
+
+Start with the [circuit QED bridge](learning/BRIDGE.md) for a worked example of why the phase of a lost photon matters. The [30 milestones](learning/MILESTONES.md) connect the oscillator basics to the proof. [Related work](references/related-work.md) and the [bibliography](references/references.bib) separate the ingredients from the two limits. The [reading guide](llms.txt) maps each question to the relevant files.
 
 ## Reproduce the finite checks
 

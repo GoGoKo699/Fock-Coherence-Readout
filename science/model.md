@@ -80,6 +80,8 @@ The first bound holds even with unlimited time. In the second class, at a later 
 \min\{e^{-x/12},e^{-x/(8s_0)}\}.
 ```
 
+**A necessary time penalty.** For $`x\gt0`$, matching the controlled optimum with a shared drive requires $`s_0\ge 3/2`$. Indeed, $`x/(8s_0)\le x/12`$ is necessary. This triples the earliest leading time. It gives no sufficiency statement at that later time.
+
 The sharp value at later times for a shared drive remains open here. The attainment statement allows subleading time, including packet shaping. It gives no guarantee at an exact deadline of $`\sqrt N/(2g)`$ for each $`N`$. Holding both nonzero rates fixed as $`N`$ grows would send $`x_N`$ to infinity, outside this limit.
 
 ## Why two exponents?
